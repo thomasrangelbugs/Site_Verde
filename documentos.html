@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Documentos oficiais da J30 Eventos com súmula preenchível de futsal.">
+  <title>J30 Eventos | Documentos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/documentos.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Ir para página inicial">
+      <img src="img/logo.png?v=2" alt="Logo J30 Eventos">
+      <span>J30 Eventos</span>
+    </a>
+
+    <button class="hamburger" id="hamburger" type="button" aria-label="Abrir menu" aria-controls="site-nav" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="campeonatos.html">Campeonatos</a></li>
+        <li><a href="fotos.html">Fotos</a></li>
+        <li><a href="inscricoes.html">Inscrições</a></li>
+        <li><a href="documentos.html">Documentos</a></li>
+        <li><a href="administracao.html">Administração</a></li>
+        <li><a href="quemsomos.html">Quem Somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="nav-backdrop" id="nav-backdrop"></div>
+
+  <main class="page-main docs-main">
+    <header class="page-header fade-in">
+      <h1 class="page-title">Documentos Oficiais</h1>
+      <p class="page-subtitle">Preencha a súmula digitalmente e gere a versão para impressão/PDF com um clique.</p>
+    </header>
+
+    <section class="docs-toolbar card-panel fade-in" aria-label="Ferramentas de documentos">
+      <div>
+        <h2 class="toolbar-title">Súmula de Futsal</h2>
+        <p class="toolbar-text">Modelo preenchível para arbitragem, comissão técnica e controle de jogo.</p>
+      </div>
+
+      <div class="toolbar-actions">
+        <div>
+          <label for="docSelect">Modelo</label>
+          <select id="docSelect">
+            <option value="futsal" selected>Súmula Futsal</option>
+            <option disabled>---</option>
+            <option value="f7" disabled>Súmula Futebol 7 (em breve)</option>
+            <option value="f11" disabled>Súmula Futebol 11 (em breve)</option>
+          </select>
+        </div>
+        <button id="print-btn" class="button primary" type="button">Imprimir / Salvar PDF</button>
+      </div>
+    </section>
+
+    <section id="futsal" class="doc-sheet card-panel fade-in">
+      <div class="doc-head">
+        <div>
+          <h2 class="doc-head-title">Súmula de Futsal</h2>
+          <p class="doc-head-subtitle">Preenchimento completo para partida oficial</p>
+        </div>
+
+        <div class="totals">
+          <div class="totals-box">
+            <span>Placar final</span>
+            <input id="placarA" class="placar-input" type="number" min="0" value="0">
+            <span>x</span>
+            <input id="placarB" class="placar-input" type="number" min="0" value="0">
+          </div>
+        </div>
+      </div>
+
+      <div class="doc-grid">
+        <div class="doc-row g4">
+          <div>
+            <label for="competicao">Competição / Evento</label>
+            <input id="competicao" type="text" placeholder="Ex.: Taça Municipal de Futsal">
+          </div>
+          <div>
+            <label for="fase">Fase</label>
+            <input id="fase" type="text" placeholder="Ex.: Quartas de final">
+          </div>
+          <div>
+            <label for="data-jogo">Data</label>
+            <input id="data-jogo" type="date">
+          </div>
+          <div>
+            <label for="hora-jogo">Hora</label>
+            <input id="hora-jogo" type="time">
+          </div>
+        </div>
+
+        <div class="doc-row g3">
+          <div>
+            <label for="local-jogo">Quadra / Local</label>
+            <input id="local-jogo" type="text" placeholder="Ex.: Ginásio Municipal">
+          </div>
+          <div>
+            <label for="categoria-jogo">Categoria</label>
+            <input id="categoria-jogo" type="text" placeholder="Ex.: Adulto">
+          </div>
+          <div>
+            <label for="numero-jogo">Nº do jogo</label>
+            <input id="numero-jogo" type="text" placeholder="Opcional">
+          </div>
+        </div>
+
+        <div class="doc-team-grid">
+          <article class="doc-team">
+            <div class="doc-team-head">Equipe A</div>
+            <div class="doc-team-body">
+              <div>
+                <label for="teamAName">Nome da equipe</label>
+                <input id="teamAName" type="text" placeholder="Nome da equipe A">
+              </div>
+
+              <div class="doc-row g3">
+                <div>
+                  <label for="aP1">1º Período</label>
+                  <input id="aP1" type="number" min="0" value="0">
+                </div>
+                <div>
+                  <label for="aP2">2º Período</label>
+                  <input id="aP2" type="number" min="0" value="0">
+                </div>
+                <div>
+                  <label for="aTotal">Total</label>
+                  <input id="aTotal" type="number" value="0" readonly>
+                </div>
+              </div>
+
+              <div class="table-wrap">
+                <table id="tblA">
+                  <thead>
+                    <tr>
+                      <th class="col-num">Nº</th>
+                      <th>Atleta</th>
+                      <th class="col-goals">Gols</th>
+                      <th class="col-discipline">Advertências</th>
+                      <th class="col-discipline">Expulsões</th>
+                      <th class="col-notes">Observações</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+
+              <div class="doc-actions">
+                <button type="button" class="btn" data-row-action="add" data-team="A">+ Adicionar atleta</button>
+                <button type="button" class="btn ghost" data-row-action="remove" data-team="A">- Remover última linha</button>
+              </div>
+
+              <div class="doc-row g2">
+                <div>
+                  <label for="tecnico-a">Técnico</label>
+                  <input id="tecnico-a" type="text">
+                </div>
+                <div>
+                  <label for="auxiliar-a">Auxiliar / Preparador</label>
+                  <input id="auxiliar-a" type="text">
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="doc-team">
+            <div class="doc-team-head">Equipe B</div>
+            <div class="doc-team-body">
+              <div>
+                <label for="teamBName">Nome da equipe</label>
+                <input id="teamBName" type="text" placeholder="Nome da equipe B">
+              </div>
+
+              <div class="doc-row g3">
+                <div>
+                  <label for="bP1">1º Período</label>
+                  <input id="bP1" type="number" min="0" value="0">
+                </div>
+                <div>
+                  <label for="bP2">2º Período</label>
+                  <input id="bP2" type="number" min="0" value="0">
+                </div>
+                <div>
+                  <label for="bTotal">Total</label>
+                  <input id="bTotal" type="number" value="0" readonly>
+                </div>
+              </div>
+
+              <div class="table-wrap">
+                <table id="tblB">
+                  <thead>
+                    <tr>
+                      <th class="col-num">Nº</th>
+                      <th>Atleta</th>
+                      <th class="col-goals">Gols</th>
+                      <th class="col-discipline">Advertências</th>
+                      <th class="col-discipline">Expulsões</th>
+                      <th class="col-notes">Observações</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+
+              <div class="doc-actions">
+                <button type="button" class="btn" data-row-action="add" data-team="B">+ Adicionar atleta</button>
+                <button type="button" class="btn ghost" data-row-action="remove" data-team="B">- Remover última linha</button>
+              </div>
+
+              <div class="doc-row g2">
+                <div>
+                  <label for="tecnico-b">Técnico</label>
+                  <input id="tecnico-b" type="text">
+                </div>
+                <div>
+                  <label for="auxiliar-b">Auxiliar / Preparador</label>
+                  <input id="auxiliar-b" type="text">
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="doc-row g3">
+          <div>
+            <label for="arbitro-1">Árbitro nº 1</label>
+            <input id="arbitro-1" type="text" placeholder="Nome do árbitro 1">
+          </div>
+          <div>
+            <label for="arbitro-2">Árbitro nº 2</label>
+            <input id="arbitro-2" type="text" placeholder="Nome do árbitro 2">
+          </div>
+          <div>
+            <label for="mesario">Mesário</label>
+            <input id="mesario" type="text" placeholder="Nome do mesário">
+          </div>
+        </div>
+
+        <div class="doc-row g2">
+          <div>
+            <label for="observacoes">Observações gerais</label>
+            <textarea id="observacoes" rows="4" placeholder="Ocorrências, W.O., relatos de cartões e observações gerais"></textarea>
+          </div>
+
+          <div>
+            <label>Assinaturas (preencher no impresso)</label>
+            <div class="signature-grid">
+              <div class="signature-pill">(_____________________) Técnico 1</div>
+              <div class="signature-pill">(_____________________) Técnico 2</div>
+              <div class="signature-pill">(_____________________) Árbitro 1</div>
+              <div class="signature-pill">(_____________________) Árbitro 2</div>
+              <div class="signature-pill">(_____________________) Mesário 1</div>
+              <div class="signature-pill">(_____________________) Mesário 2</div>
+            </div>
+            <p class="doc-note">Dica: use o botão "Imprimir / Salvar PDF" para gerar a versão oficial da súmula.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section>
+        <h3 class="footer-title">J30 Eventos Esportivos</h3>
+        <p class="footer-text">Documentação oficial padronizada para arbitragem, organização e histórico de partidas.</p>
+      </section>
+
+      <section>
+        <h3 class="footer-title">Redes Sociais</h3>
+        <div class="social-links">
+          <a href="https://www.facebook.com/p/J30-Eventos-100068557909182/" target="_blank" rel="noopener noreferrer" aria-label="Facebook da J30 Eventos">
+            <img src="img/icons/facebook.svg" alt="Ícone do Facebook" loading="lazy">
+          </a>
+          <a href="https://www.instagram.com/j30eventosesportivosmomentos/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da J30 Eventos">
+            <img src="img/icons/instagram.svg" alt="Ícone do Instagram" loading="lazy">
+          </a>
+        </div>
+      </section>
+
+      <section>
+        <h3 class="footer-title">Parceiros</h3>
+        <div class="partner-grid">
+          <img src="img/parceiros/a.png?v=2" alt="Parceiro A" loading="lazy">
+          <img src="img/parceiros/b.png?v=2" alt="Parceiro B" loading="lazy">
+          <img src="img/parceiros/c.png?v=2" alt="Parceiro C" loading="lazy">
+          <img src="img/parceiros/d.png?v=2" alt="Parceiro D" loading="lazy">
+          <img src="img/parceiros/e.png?v=2" alt="Parceiro E" loading="lazy">
+          <img src="img/parceiros/f.png?v=2" alt="Parceiro F" loading="lazy">
+          <img src="img/parceiros/g.png?v=2" alt="Parceiro G" loading="lazy">
+          <img src="img/parceiros/h.png?v=2" alt="Parceiro H" loading="lazy">
+        </div>
+      </section>
+    </div>
+  </footer>
+
+  <script src="scripts/app.js" defer></script>
+  <script src="scripts/documentos.js" defer></script>
+</body>
+</html>
