@@ -27,7 +27,7 @@ Abra index.html no navegador.
 
 ## Deploy / Demonstracao
 
-Publique a pasta raiz no Netlify.
+https://j30eventos.com.br/
 
 ## Repositorio
 
