@@ -1,40 +1,60 @@
-﻿# J30 Eventos Esportivos
+# J30 Eventos Esportivos
 
-> Portal web para eventos esportivos com campeonatos, inscricoes e sumularios.
+Site multipágina para divulgação de campeonatos e eventos, com inscrições, fotos, documentos, sumário editável e páginas administrativas demonstrativas.
 
-## Sobre o projeto
+## Estado do projeto
 
-Site institucional da J30 Eventos Esportivos com paginas de campeonatos, inscricoes, galeria de fotos, documentos (sumulario editavel por times), administracao, quem somos e contato. Home com carrossel responsivo, navegacao mobile com hamburger menu e experiencia pensada para organizadores e participantes.
+Aplicação web estática executada no navegador. O repositório não define etapa de instalação nem de compilação, salvo quando indicado abaixo.
 
-## Funcionalidades principais
+## Funcionalidades
 
-- Home com carrossel de banners responsivo
-- Paginas de campeonatos, inscricoes e fotos
-- Sumulario digital editavel por times
-- Area administrativa e pagina institucional
-- Menu hamburger e layout mobile-first
+- Home com carrossel
+- Campeonatos e inscrições
+- Galeria de fotos
+- Documento/súmula editável e impressão
+- Páginas institucionais
+- Menu móvel
 
-## Tecnologias utilizadas
+## Tecnologias
 
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
-- Netlify
 
-## Como executar
+## Estrutura principal
 
-Abra index.html no navegador.
+- `index.html — início`
+- `campeonatos.html, inscricoes.html e fotos.html — conteúdo`
+- `documentos.html — súmula`
+- `administracao.html — interface demonstrativa`
+- `scripts/app.js — navegação e carrossel`
+- `scripts/documentos.js — edição e impressão`
+- `style/ e img/ — apresentação`
 
-## Deploy / Demonstracao
+## Executar localmente
 
-Publique a pasta raiz no Netlify.
+Não há dependências de pacote nem comando de build registrado para este projeto. Abra `index.html` em um navegador moderno.
 
-## Repositorio
+## Como usar
 
-[github.com/thomasrangelbugs/j30-eventos-website](https://github.com/thomasrangelbugs/j30-eventos-website)
+- Navegue pelo menu.
+- Na página de documentos, edite campos e use a impressão do navegador.
+- Teste o menu móvel e o carrossel.
 
-## Autor
+## Testes
 
-**Thomas Rangel Bugs**
+Não foi identificado script de teste automatizado. Valide manualmente os fluxos descritos em **Como usar**, em desktop e em viewport móvel.
 
-Desenvolvido para portfolio, estudo e pratica de desenvolvimento web/mobile.
+## Publicação
+
+O projeto não contém configuração de deploy. Sirva os arquivos estáticos preservando a estrutura de pastas e usando o arquivo de entrada indicado acima.
+
+## Limitações e segurança
+
+- Não existe backend, banco de dados ou autenticação real.
+- Formulários de inscrição/administração não constituem fluxo seguro de produção.
+- A edição da súmula ocorre apenas na página atual, salvo comportamento explícito do navegador.
+
+## Repositório
+
+[redobrai-del/thomas-projetos](https://github.com/redobrai-del/thomas-projetos)
