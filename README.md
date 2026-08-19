@@ -1,4 +1,4 @@
-# J30 Eventos Esportivos
+﻿# J30 Eventos Esportivos
 
 Site multipágina para divulgação de campeonatos e eventos, com inscrições, fotos, documentos, sumário editável e páginas administrativas demonstrativas.
 
@@ -55,6 +55,15 @@ O projeto não contém configuração de deploy. Sirva os arquivos estáticos pr
 - Formulários de inscrição/administração não constituem fluxo seguro de produção.
 - A edição da súmula ocorre apenas na página atual, salvo comportamento explícito do navegador.
 
+
+## Requisitos
+
+- Navegador moderno (Chrome, Edge, Firefox ou Safari atualizado)
+- Conexão com a internet apenas para recursos externos integrados, quando aplicável
 ## Repositório
 
-[redobrai-del/thomas-projetos](https://github.com/redobrai-del/thomas-projetos)
+[thomasrangelbugs/j30-eventos-website](https://github.com/thomasrangelbugs/j30-eventos-website)
+
+## Autor
+
+**Thomas Rangel Bugs** — [github.com/thomasrangelbugs](https://github.com/thomasrangelbugs)
